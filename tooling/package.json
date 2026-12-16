@@ -17,6 +17,6 @@
   },
   "devDependencies": {
     "@types/node": "^24.10.1",
-    "vite": "^8.3.4"
+    "vite": "^8.3.7"
   }
 }
